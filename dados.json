@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "Atualizado em 14/12/2026, 02:33:14",
+  "atualizadoEm": "Atualizado em 14/12/2026, 20:15:07",
   "periodo": {
     "label": "Últimos 7 dias"
   },
@@ -328,11 +328,11 @@
       "camps": []
     },
     {
-      "nome": "UNIÃO DE MINAS",
+      "nome": "PADARIA RAINHA DA SUL - 05",
       "seg": "—",
       "plano": "Start",
-      "ig": "@barerestaurante.uniaodeminas",
-      "acc": "1076173037436485",
+      "ig": "—",
+      "acc": "892357802999114",
       "status": "API_PENDENTE",
       "spend": 0,
       "impr": 0,
@@ -347,11 +347,11 @@
       "camps": []
     },
     {
-      "nome": "PADARIA RAINHA DA SUL - 05",
+      "nome": "UNIÃO DE MINAS",
       "seg": "—",
       "plano": "Start",
-      "ig": "—",
-      "acc": "892357802999114",
+      "ig": "@barerestaurante.uniaodeminas",
+      "acc": "1076173037436485",
       "status": "API_PENDENTE",
       "spend": 0,
       "impr": 0,
